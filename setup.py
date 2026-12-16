@@ -11,7 +11,7 @@ setup(
         "jsonrpcclient==4.0.3",  # Pinned for MCP communication stability
         "jinja2==3.1.4",        # Pinned latest stable as of March 2025 for advanced templating
         "tenacity==8.5.0",      # Pinned for retry logic in MCPClient (already used)
-        "requests==2.32.3",     # Pinned for HTTP requests in MCPClient
+        "requests==2.33.0",     # Pinned for HTTP requests in MCPClient
         "flask==3.0.3",         # Add Flask for MCPServer
         "google>=3.0.0",
         "PyPDF2>=3.0.1",
